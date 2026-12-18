@@ -2,7 +2,7 @@
 
 # LiveCRM MCP server
 
-Typed, audited tools for Salesforce and HubSpot: deduplication, normalization, enrichment, assignment, job changes, record creation, mass update and segmentation. Reads are free and change nothing. Every write sits behind a permission you grant, and every write can be reversed.
+Typed, audited tools for Salesforce, HubSpot and Dynamics 365: deduplication, normalization, enrichment, assignment, job changes, record creation, list import, mass update and segmentation. Reads are free and change nothing. Every write sits behind a permission you grant, and every write can be reversed.
 
 **This is a hosted server.** This repository holds its documentation and registry metadata, not its source code. Using it needs a LiveCRM account.
 
